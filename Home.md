@@ -14,5 +14,8 @@ The specific scenario that this tool is meant for is...
 * The quality of the resulting .chart file directly depends on the quality of the GuitarPro tab.
 * ConvertHero **WILL** make mistakes because mapping 30+ tones to 5 notes is **HARD**.
 
+## General Use
+* Use the 'Remove Track' buttons to remove MIDI tracks for incorrect instruments.
+* Use the 'UP' and 'DOWN' buttons to change the priority of the noes in a track. If two instruments are playing at the same time only the notes from the top track will be included in the final chart.
 
 
